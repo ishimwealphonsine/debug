@@ -20,7 +20,7 @@ console.log("Final Array:", cleaned);
 
 
 // Looping backward to avoid skipping elements after splicing
-function cleanDatabase(recordIds) {
+function cleanDatabase1(recordIds) {
 // Requirement: Remove all odd numbers from the array
 for (let i = recordIds.length - 1; i >= 0; i--) {
 if (recordIds[i] % 2 !== 0) {
@@ -34,7 +34,7 @@ return recordIds;
 
 // Test Case
 const data1 = [1, 3, 4, 6, 7, 9, 10];
-const cleaned1 = cleanDatabase(data1);
+const cleaned1 = cleanDatabase1(data1);
 
 console.log("Final Array:", cleaned1);
 // EXPECTED: [4, 6, 10]
@@ -42,7 +42,7 @@ console.log("Final Array:", cleaned1);
 
 
 
-function cleanDatabase(recordIds) {
+function cleanDatabase2(recordIds) {
   // Requirement: Remove all odd numbers from the array
   return recordIds.filter(id => id % 2 === 0);
 }
@@ -51,7 +51,7 @@ function cleanDatabase(recordIds) {
 
 // Test Case
 const data2 = [1, 3, 4, 6, 7, 9, 10];
-const cleaned2 = cleanDatabase(data2);
+const cleaned2 = cleanDatabase2(data2);
 
 console.log("Final Array:", cleaned2);
 // EXPECTED: [4, 6, 10]
